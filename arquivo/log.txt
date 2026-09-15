@@ -1,0 +1,9 @@
+[2025-10-01 10:00:01] INFO Usuário 'Alice' logou com sucesso.
+[2025-10-01 10:00:15] ERRO Falha de conexão com o banco de dados.
+[2025-10-01 10:00:30] INFO Iniciando rotina de backup.
+[2025-10-01 10:00:45] ALERTA Espaço em disco baixo no servidor X.
+[2025-10-01 10:01:00] INFO Rotina de backup concluída.
+[2025-10-01 10:01:00] ERRO Falha na tentativa de requisição a API.
+[2025-10-01 10:01:00] ALERTA Possível tentativa de ataque hacker.
+[2025-10-01 10:01:00] ERRO Tentativa de acesso não autorizado.
+[2025-10-01 10:01:00] INFO Serviço de busca carregado e pronto.

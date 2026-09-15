@@ -1,0 +1,11 @@
+#include <stdio.h> // Biblioteca padrão
+
+/* Esta função principal
+   retorna zero no final. */
+int main() {
+    int x = 10; // Declara a variável x
+    if (x > 5) {
+        printf("Maior que cinco\n");
+    }
+    return 0;
+}

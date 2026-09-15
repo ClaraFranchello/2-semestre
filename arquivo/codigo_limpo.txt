@@ -1,0 +1,9 @@
+#include <stdio.h> /
+/ Esta função principal
+   retorna zero no final. */int main() {
+    int x = 10; /    if (x > 5) {
+        printf("Maior que cinco\n");
+    }
+    return 0;
+}
+�
